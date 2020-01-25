@@ -1,6 +1,6 @@
 Getting Started
 
-Installing all the dependency needed for development
+Installing all the dependencies needed for development
 
 Pip
 ===
@@ -24,3 +24,12 @@ pip list -o
 
 Output current set of modules requirements, redirect into file requirements.txt:
 pip freeze > requirements.txt
+
+Other Dependencies
+==
+The requirements.txt file in the repository is a list that can be used to download the correct versions of all the required modules. To use it, navigate to the directory you have it downloaded in, then run:
+    pip install -r requirements.txt
+
+Documentation
+==
+We use robotpy for most of the code relating to the robot. Documentation can be found at [robotpy.readthedocs.io](robotpy.readthedocs.io)
