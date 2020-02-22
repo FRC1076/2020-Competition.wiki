@@ -32,4 +32,4 @@ The requirements.txt file in the repository is a list that can be used to downlo
 
 Documentation
 ==
-We use robotpy for most of the code relating to the robot. Documentation can be found at [robotpy.readthedocs.io](robotpy.readthedocs.io)
+We use robotpy for most of the code relating to the robot. Documentation can be found at [https://robotpy.readthedocs.io](https://robotpy.readthedocs.io)
