@@ -2,6 +2,14 @@ Getting Started
 
 Installing all the dependencies needed for development
 
+
+
+Python:
+Make sure you have 64 bit python!
+
+Install the following library on windows:
+vc_redist x64: https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads
+
 Pip
 ===
 Get the python modules required for this project:
