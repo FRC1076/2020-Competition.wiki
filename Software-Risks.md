@@ -1,0 +1,5 @@
+- Camera Failure
+- Code errors and crashes
+- Faulty/unreliable connections that can be bumped for radio, rio
+- Code not being deployed to robot correctly or not at all
+- Bad code being deployed to robot
