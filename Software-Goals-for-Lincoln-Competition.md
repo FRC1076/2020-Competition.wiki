@@ -7,3 +7,4 @@
 
 - New Driverstation 
 - New Controllers
+- Removal of bad controllers/hardware
